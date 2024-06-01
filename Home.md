@@ -2,6 +2,7 @@
 1. [Структура проекта](https://github.com/fatkheev/employees_service/wiki/Структура-проекта)
 2. [Схема базы данных](https://github.com/fatkheev/employees_service/wiki/Схема-базы-данных)
 3. [Схема API](https://github.com/fatkheev/employees_service/wiki/Схема-API)
+4. [Использование Swagger для документации API](https://github.com/fatkheev/employees_service/wiki/Использование-Swagger-для-документации-API)
 
 
 Описание таблиц и колонок
