@@ -1,5 +1,5 @@
 Сервис сотрудников
-go get github.com/joho/godotenv для подтягивания данных для подключения постгресс
+1. [Структура проекта](https://github.com/fatkheev/employees_service/wiki/Структура-проекта)
 
 
 Описание таблиц и колонок
