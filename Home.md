@@ -1,5 +1,6 @@
 Сервис сотрудников
 1. [Структура проекта](https://github.com/fatkheev/employees_service/wiki/Структура-проекта)
+2. [Схема базы данных](https://github.com/fatkheev/employees_service/wiki/Схема-базы-данных)
 
 
 Описание таблиц и колонок
