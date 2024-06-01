@@ -3,6 +3,7 @@
 2. [Схема базы данных](https://github.com/fatkheev/employees_service/wiki/Схема-базы-данных)
 3. [Схема API](https://github.com/fatkheev/employees_service/wiki/Схема-API)
 4. [Использование Swagger для документации API](https://github.com/fatkheev/employees_service/wiki/Использование-Swagger-для-документации-API)
+5. [Решение распространенных проблем](https://github.com/fatkheev/employees_service/wiki/Решение-распространенных-проблем)
 
 
 Описание таблиц и колонок
